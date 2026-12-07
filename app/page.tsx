@@ -13,6 +13,9 @@ export const revalidate = 60;
 export default async function Home() {
   const whatsappMessage = "Olá! Gostaria de saber mais sobre os serviços de intercâmbio.";
   const whatsappUrl = getWhatsAppLink(whatsappMessage);
+  // Atualiza também os links antigos de contato salvos no carrossel do CMS.
+  const getHeroLink = (href: string) =>
+    /(?:wa\.me\/|phone=)\+?5519981236025/.test(href) ? whatsappUrl : href;
 
   // Buscar slides do Sanity CMS
   // Os slides são buscados ordenados por 'order' (menor = primeiro) e apenas slides ativos
@@ -34,12 +37,12 @@ export default async function Home() {
         videoUrl: undefined, // Por enquanto sem vídeo, mas pode ser adicionado ao schema depois
         ctaPrimary: slide.ctaPrimary ? {
           text: slide.ctaPrimary.text,
-          href: slide.ctaPrimary.href,
+          href: getHeroLink(slide.ctaPrimary.href),
           external: slide.ctaPrimary.external || false,
         } : undefined,
         ctaSecondary: slide.ctaSecondary ? {
           text: slide.ctaSecondary.text,
-          href: slide.ctaSecondary.href,
+          href: getHeroLink(slide.ctaSecondary.href),
           external: slide.ctaSecondary.external || false,
         } : undefined,
       }))
