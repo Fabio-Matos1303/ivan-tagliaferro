@@ -3,7 +3,7 @@ import { Card } from "@/app/components/ui/Card";
 import { getWhatsAppLink } from "@/app/lib/constants";
 import { FiMessageCircle, FiCheck, FiBookOpen, FiUsers, FiShare2, FiFileText, FiMapPin, FiHeart } from "react-icons/fi";
 import { HeroVideoBackground, HeroSlide } from "@/app/components/sections/HeroVideoBackground";
-import { AlanaAssistant } from "@/app/components/sections/AlanaAssistant";
+import { ContactCTA } from "@/app/components/sections/ContactCTA";
 import { getHeroSlides } from "@/app/lib/sanity/queries";
 import { urlFor } from "@/sanity/lib/image";
 
@@ -332,8 +332,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Alana Assistant */}
-      <AlanaAssistant />
+      <ContactCTA />
 
       {/* CTA Final */}
       <section className="py-16 lg:py-24 bg-[var(--primary)] text-white">

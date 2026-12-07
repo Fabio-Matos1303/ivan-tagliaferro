@@ -1,7 +1,7 @@
 import { Button } from "@/app/components/ui/Button";
 import { Card } from "@/app/components/ui/Card";
 import { getWhatsAppLink, siteConfig } from "@/app/lib/constants";
-import { AlanaAssistant } from "@/app/components/sections/AlanaAssistant";
+import { ContactCTA } from "@/app/components/sections/ContactCTA";
 import { FiMessageCircle, FiAward, FiBook, FiGlobe, FiUsers, FiTarget } from "react-icons/fi";
 import Image from "next/image";
 
@@ -343,8 +343,7 @@ export default function SobrePage() {
         </div>
       </section>
 
-      {/* Alana Assistant */}
-      <AlanaAssistant />
+      <ContactCTA />
 
       {/* CTA */}
       <section className="py-16 lg:py-24 bg-[var(--primary)] text-white">

@@ -4,7 +4,7 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://ivantagliaferro.com.br",
   
   // Contato
-  whatsapp: "5519981236025", // Alana - Assistente IA
+  whatsapp: "5519982514713",
   email: "contato@ivantagliaferro.com.br",
   
   // Navegação
